@@ -1,0 +1,13 @@
+Product,Region,Sales,Units,Month
+Laptop,North,45000,30,January
+Phone,South,32000,80,January
+Tablet,East,18000,45,January
+Laptop,South,52000,35,February
+Phone,North,28000,70,February
+Tablet,West,22000,55,February
+Laptop,East,41000,28,March
+Phone,West,35000,90,March
+Tablet,North,19000,48,March
+Laptop,West,60000,40,April
+Phone,East,30000,75,April
+Tablet,South,25000,60,April
